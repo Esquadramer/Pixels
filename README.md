@@ -32,11 +32,6 @@ Sou um Desenvolvedor Backend apaixonado por Criação de Programas e Jogos. Ador
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
 
-## 📊 Estatísticas do GitHub
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Esquadramer&area=false&hide_border=true&hide_title=true&theme=gotham" height="250" alt="activity-graph graph"  />
-</div>
-
 # 📌 Projeto
 
 ![Screenshot do Meu Projeto](/public/print.png)
